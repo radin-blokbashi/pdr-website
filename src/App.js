@@ -1,15 +1,19 @@
-import Navbar from "./components/navbar";
-import Hero from "./components/heroes";
-import Khadamat from "./components/khadamat";
 
+import { Routes, Route } from "react-router-dom";
+import Navbar from "./components/navbar";
+
+import Home from "./pages/home";
+import About from "./pages/about";
 
 function App() {
   return (
     <>
       <Navbar />
-      <Hero />
-      <Khadamat />
-      
+
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/about" element={<About />} />
+      </Routes>
     </>
   );
 }

@@ -19,7 +19,7 @@ function Hero() {
 
       <div className="relative z-10 max-w-6xl mx-auto w-full px-8 py-32">
         <div className="max-w-2xl">
-          <p className="text-orange-400 text-sm font-bold tracking-widest mb-7">
+          <p className="text-orange-400  font-bold tracking-widest mb-7 text-xl">
             PEYMAN PDR
           </p>
 

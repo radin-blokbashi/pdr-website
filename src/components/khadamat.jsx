@@ -70,9 +70,7 @@ function Khadamat() {
 
               <div className="p-7">
                 <div className="flex items-center justify-between mb-5">
-                  <span className="text-orange-500 text-sm font-bold">
-                    0{service.id}
-                  </span>
+                  
 
                   <span className="w-10 h-px bg-orange-500"></span>
                 </div>
