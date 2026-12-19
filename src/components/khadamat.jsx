@@ -40,7 +40,7 @@ function Khadamat() {
       <div className="max-w-6xl mx-auto">
 
         <div className="mb-14">
-          <p className="text-orange-500 font-bold text-sm mb-4">
+          <p className="text-orange-500 text-lg mb-4 font-extrabold">
             خدمات ما
           </p>
 

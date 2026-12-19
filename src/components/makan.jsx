@@ -7,7 +7,7 @@ function Makan() {
       className="bg-[#151515] text-white py-24 px-6"
     >
       <div className="max-w-6xl mx-auto">
-        <p className="text-orange-500 font-bold mb-4">
+        <p className="text-orange-500 text-lg mb-4 font-extrabold">
           مکان ما
         </p>
 
